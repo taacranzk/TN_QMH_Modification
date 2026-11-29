@@ -32,7 +32,7 @@
 			<Property Name="NI.SortType" Type="Int">3</Property>
 			<Item Name="Message Queue.lvlib" Type="Library" URL="../support/Message Queue/Message Queue.lvlib"/>
 			<Item Name="User Event - Stop.lvlib" Type="Library" URL="../support/User Event - Stop/User Event - Stop.lvlib"/>
-			<Item Name="Check Loop Error.vi" Type="VI" URL="../support/Check Loop Error.vi"/>
+			<Item Name="Helper Loop.lvclass" Type="LVClass" URL="../support/Helper Loop/Helper Loop.lvclass"/>
 		</Item>
 		<Item Name="Loop" Type="Folder">
 			<Item Name="UI.lvlib" Type="Library" URL="../Loop/UI/UI.lvlib"/>
