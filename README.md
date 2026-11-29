@@ -6,7 +6,6 @@ https://stacksequencenotpass.net/queued-message-handler/
 
 
 - LabVIEW 2026 Q3で作成
-- 2020で読み取れるようには保存
 
 手を加えたところ
 #### Launcher.vi
@@ -30,3 +29,6 @@ All Message Queues.ctlのメッセージキューの数を変更したあとに�
 #### VI Script - Copy Templete MHL.vi
 All Message Queues.ctlのメッセージキューの数を変更したあとにこのVIを実行すると、MHL TempleteにあるMHL.lvlibをLoopフォルダにコピーして名前をメッセージキュー.lvlibにする。
 削除は手動。エラー配線などをちゃんとしていないですし、バグがあるかもしれません。
+
+### ヘルパーループ用のLabVIEWクラスを追加
+周期処理に使える。
