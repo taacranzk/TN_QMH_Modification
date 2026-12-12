@@ -5,6 +5,7 @@ LabVIEWのQueued Message Handlerをベースに手を加えたものです。
 https://stacksequencenotpass.net/queued-message-handler/
 
 LabVIEWバージョン : LabVIEW 2026 Q3で作成
+
 保存バージョン
 - System String：LabVIEW 2024。
 - UTF-8 : LabVIEW 2026
