@@ -2,7 +2,7 @@
 LabVIEWのQueued Message Handlerをベースに手を加えたものです。
 
 ブログ
-https://stacksequencenotpass.net/queued-message-handler/
+改造版Queued Message Handler https://stacksequencenotpass.net/my_qmh/
 
 LabVIEWバージョン : LabVIEW 2026 Q3で作成
 
