@@ -2,10 +2,13 @@
 LabVIEWのQueued Message Handlerをベースに手を加えたものです。
 
 ブログ
-https://stacksequencenotpass.net/queued-message-handler/
+改造版Queued Message Handler https://stacksequencenotpass.net/my_qmh/
 
+LabVIEWバージョン : LabVIEW 2026 Q3で作成
 
-- LabVIEW 2026 Q3で作成
+保存バージョン
+- System String：LabVIEW 2024。
+- UTF-8 : LabVIEW 2026
 
 手を加えたところ
 #### Launcher.vi
@@ -31,4 +34,4 @@ All Message Queues.ctlのメッセージキューの数を変更したあとに�
 削除は手動。エラー配線などをちゃんとしていないですし、バグがあるかもしれません。
 
 ### ヘルパーループ用のLabVIEWクラスを追加
-周期処理に使える。
+ここでのヘルパーループは周期的にメッセージを送る補助的なループです。
